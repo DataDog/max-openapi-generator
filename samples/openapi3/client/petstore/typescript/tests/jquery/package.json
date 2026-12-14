@@ -32,5 +32,10 @@
   },
   "author": "",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "overrides": {
+    "webpack-cli": {
+      "cross-spawn": "^6.0.8"
+    }
+  }
 }
